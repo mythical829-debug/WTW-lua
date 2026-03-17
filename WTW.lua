@@ -2,7 +2,7 @@
 --[[ Jangan di jual wok!, kasian gw bikin susah susah malah SC ni di jual, GAK RESPECT BANGET WOK!! ]]--
 
 MythicalFist_enabled = false
-MythicalFist_targetItemId = 242
+MythicalFist_targetItemId = 0
 MythicalFist_scanInterval = 1000
 MythicalFist_moveDelay = 50
 MythicalFist_useSimplePath = true

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="https://raw.githubusercontent.com/mythical829-debug/WTW-lua/refs/heads/main/style.css">
+</head>
+<body>
+  <div class="card">
+    <h2 id="title">Status Player</h2>
+    <button onclick="kirimKeLua()">Klik Saya</button>
+  </div>
+
+  <script>
+    function kirimKeLua() {
+      // Mengirim pesan/data ke environment Lua
+      window.webkit.messageHandlers.toLua.postMessage({ action: "button_clicked", value: 100 });
+    }
+
+    // Fungsi yang nantinya dipanggil oleh Lua
+    function updateTitle(text) {
+      document.getElementById("title").innerText = text;
+    }
+  </script>
+</body>
+</html>
